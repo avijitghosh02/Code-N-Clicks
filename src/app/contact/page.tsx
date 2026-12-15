@@ -83,7 +83,7 @@ export default function ContactPage() {
               </h1>
 
               <p className="text-base sm:text-lg md:text-xl text-brand-graphite/80 leading-relaxed font-sans max-w-2xl">
-                Tell us what you want to build. Learn more <Link href="/about" className="text-brand-blue hover:underline font-bold transition-colors">about our company</Link> or explore our full suite of <Link href="/services" className="text-brand-blue hover:underline font-bold transition-colors">web & software services</Link> to get started.
+                Tell us what you want to build. Learn more <Link href="/about" className="text-brand-blue hover:underline font-bold transition-colors">about our company</Link> or explore our <Link href="/services/custom-software-development" className="text-brand-blue hover:underline font-bold transition-colors">custom software services</Link> to get started.
               </p>
 
               {/* Interactive Contact Info Cluster Matrix */}

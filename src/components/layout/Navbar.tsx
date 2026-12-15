@@ -71,17 +71,15 @@ const serviceGroups = [
   {
     title: "Specialised",
     items: [
-      { label: "Google & Meta Ads", href: "/services/google-meta-ads", icon: BarChart3, desc: "PPC & paid social campaigns" },
-      // { label: "Hotel Systems", href: "/hotel-management-system-development-company", icon: Hotel, desc: "PMS, booking & channel mgmt" },
       // { label: "Booking Engines", href: "/services/booking-engine-development", icon: CalendarCheck, desc: "Direct zero-commission bookings" },
-      { label: "Startup Websites", href: "/website-development-for-startups", icon: Building2, desc: "MVP launches in 2-3 weeks" },
+      { label: "Startup Websites", href: "/services/web-development", icon: Building2, desc: "MVP launches in 2-3 weeks" },
     ],
   },
 ];
 
 const featuredService = {
-  title: "React Development Company",
-  href: "/react-development-company",
+  title: "Web Development Services",
+  href: "/services/web-development",
   desc: "Enterprise-grade React, Next.js & Angular engineering with TypeScript, Spring Boot APIs, and cloud-native deployment.",
   badge: "Popular",
 };
@@ -143,7 +141,6 @@ const companyLinks = [
 const simpleLinks = [
   { label: "Home", href: "/" },
   { label: "Case Studies", href: "/case-studies" },
-  { label: "Industries", href: "/industries" },
   { label: "Technologies", href: "/technologies" },
 ];
 
@@ -522,7 +519,7 @@ const Navbar = () => {
 
                       {/* View All */}
                       <Link
-                        href="/services"
+                        href="/services/custom-software-development"
                         className="mt-3 flex items-center justify-center gap-2 py-2.5 rounded-xl border border-gray-200 text-[12px] font-semibold text-gray-500 hover:text-[#1b4cd3] hover:border-[#1b4cd3]/30 hover:bg-blue-50/50 transition-all duration-200"
                       >
                         View all services
@@ -611,7 +608,7 @@ const Navbar = () => {
                           </div>
                         ))}
                         <Link
-                          href="/services"
+                          href="/services/custom-software-development"
                           className="flex items-center gap-2 px-3 py-2.5 text-xs font-bold text-[#1b4cd3]"
                         >
                           View all services <ArrowRight className="w-3 h-3" />

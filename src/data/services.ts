@@ -37,9 +37,9 @@ export const services: ServiceData[] = [
     slug: "web-development",
     title: "Web Development",
     tagline:
-      "Fast, SEO-friendly websites and [React development company](/react-development-company) applications built to generate leads.",
+      "Fast, SEO-friendly websites and [web development](/services/web-development) applications built to generate leads.",
     description:
-      "We build responsive business websites, [startup website development](/website-development-for-startups) solutions, React web apps, and [custom software development](/services/custom-software-development) platforms with clean code, [topical search technologies](/technologies) structure, fast loading, and conversion-focused [case studies](/case-studies) user journeys.",
+      "We build responsive business websites, [web development](/services/web-development) solutions, React web apps, and [custom software development](/services/custom-software-development) platforms with clean code, [topical search technologies](/technologies) structure, fast loading, and conversion-focused [case studies](/case-studies) user journeys.",
     icon: Code,
     process: [
       {

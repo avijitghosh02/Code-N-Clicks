@@ -12,6 +12,7 @@ import {
 import Section from "@/components/shared/Section";
 import ContactForm from "@/components/shared/ContactForm";
 import { getServiceBySlug, services } from "@/data/services";
+import { approvedPaths } from "@/lib/approved-routes.generated";
 import { testimonials } from "@/data/testimonials";
 import {
   organizationSchema,
@@ -481,8 +482,12 @@ interface Props {
 }
 
 // Generate static routes at build time for speed & crawlability
+export const dynamicParams = false;
+
 export function generateStaticParams() {
-  return services.map((s) => ({ slug: s.slug }));
+  return services
+    .filter((service) => approvedPaths.has(`/services/${service.slug}`))
+    .map((service) => ({ slug: service.slug }));
 }
 
 const serviceMetaTitles: Record<string, string> = {
@@ -550,7 +555,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   const extras =
     serviceExtras[service.slug] || serviceExtras["web-development"];
   const relatedServices = services
-    .filter((s) => s.slug !== service.slug)
+    .filter((s) => s.slug !== service.slug && approvedPaths.has(`/services/${s.slug}`))
     .slice(0, 3);
 
   const relatedCaseStudies = caseStudiesByService[service.slug] || [];
@@ -628,7 +633,6 @@ export default async function ServiceDetailPage({ params }: Props) {
       faqSchema(extras.faqs),
       breadcrumbSchema([
         { name: "Home", path: "/" },
-        { name: "Services", path: "/services" },
         { name: service.title, path },
       ]),
     ],

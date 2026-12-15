@@ -1,6 +1,7 @@
 import { Check, ArrowRight } from "lucide-react";
 import Section from "@/components/shared/Section";
 import { services } from "@/data/services";
+import { approvedPaths } from "@/lib/approved-routes.generated";
 import Link from "next/link";
 import { organizationSchema, websiteSchema, breadcrumbSchema } from "@/lib/seo";
 import { Metadata } from "next";
@@ -84,7 +85,7 @@ export default function PricingPage() {
       </section>
 
       {/* Service Pricing Loops */}
-      {services.map((service, si) => (
+      {services.filter((service) => approvedPaths.has(`/services/${service.slug}`)).map((service, si) => (
         <Section
           key={service.slug}
           className={`border-b-2 border-brand-graphite ${si % 2 === 0 ? "bg-white" : "bg-brand-mist"}`}

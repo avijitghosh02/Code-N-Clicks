@@ -79,7 +79,6 @@ export default async function IndustryDetailPage({ params }: Props) {
       serviceSchema({ name: `${industry.title} Digital Solutions`, description: industry.tagline, path }),
       breadcrumbSchema([
         { name: "Home", path: "/" },
-        { name: "Industries", path: "/industries" },
         { name: industry.title, path },
       ]),
     ]
@@ -97,10 +96,10 @@ export default async function IndustryDetailPage({ params }: Props) {
       <section className="py-16 lg:py-24 border-b-2 border-brand-graphite bg-brand-mist">
         <div className="container mx-auto px-4 lg:px-8">
           <Link
-            href="/industries"
+            href="/"
             className="inline-flex items-center gap-2 text-sm font-mono font-bold text-brand-graphite/60 hover:text-brand-blue transition-colors mb-8"
           >
-            <ArrowLeft className="w-4 h-4" /> All Industries
+            <ArrowLeft className="w-4 h-4" /> Home
           </Link>
           
           <div className="max-w-3xl space-y-6">
@@ -180,11 +179,11 @@ export default async function IndustryDetailPage({ params }: Props) {
                 "CRM Development": "crm-development",
                 "Digital Marketing": "digital-marketing",
                 "SEO": "seo",
-                "Google & Meta Ads": "google-meta-ads",
-                "Graphics Designing": "graphics-designing",
+                "Google & Meta Ads": "digital-marketing",
+                "Graphics Designing": "web-designing",
               };
               const slug = serviceSlugMap[s];
-              const href = slug ? `/services/${slug}` : "/services";
+              const href = `/services/${slug || "web-development"}`;
               return (
                 <Link
                   key={s}

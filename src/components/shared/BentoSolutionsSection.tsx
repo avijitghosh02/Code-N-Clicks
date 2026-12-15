@@ -41,7 +41,7 @@ const bentoItems = [
     title: "Booking & Reservation Systems",
     description: "Automate availability, reservations, payments, customer communication and operational workflows for businesses that depend on bookings.",
     keywords: ["Hospitality", "Travel", "Events", "Service Businesses"],
-    link: "/hotel-management-system-development-company",
+    link: "/industries/hospitality",
     linkText: "Explore Booking Engines",
     icon: CalendarCheck,
     colSpan: "lg:col-span-7",

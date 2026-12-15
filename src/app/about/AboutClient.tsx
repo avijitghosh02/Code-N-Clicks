@@ -185,7 +185,7 @@ export default function AboutClient() {
               <p className="max-w-2xl text-base md:text-lg text-brand-graphite/80 leading-relaxed font-sans pt-2">
                 CodeNClicks IT Solutions is an India-based AI-native custom software development company building scalable SaaS platforms, CRM systems, and automation-driven digital solutions for startups, hotels, and growing businesses.
 
-                We combine <Link href="/services" className="text-brand-blue hover:underline font-bold">custom software development</Link>,<Link href="/services" className="text-brand-blue hover:underline font-bold">web development</Link>, and intelligent automation to create high-performance systems that drive efficiency, growth, and real business results.
+                We combine <Link href="/services/custom-software-development" className="text-brand-blue hover:underline font-bold">custom software development</Link>, <Link href="/services/web-development" className="text-brand-blue hover:underline font-bold">web development</Link>, and intelligent automation to create high-performance systems that drive efficiency, growth, and real business results.
               </p>
 
              

@@ -917,7 +917,7 @@ export default function Home() {
               Get a Free Project Consultation <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/services"
+              href="/services/custom-software-development"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white text-white font-bold rounded-xl hover:bg-white/10 transition-all duration-300 text-sm"
             >
               Explore Our Services

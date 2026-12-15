@@ -41,7 +41,7 @@ export const caseStudies: CaseStudy[] = [
     client: "Ritu Ivy Hotel",
     industry: "Hospitality",
     category: "Web Development",
-    challenge: "Ritu Ivy Hotel needed a polished hotel website that could showcase rooms, amenities, local trust signals, and direct booking paths built on [hotel management software](/hotel-management-system-development-company) guidelines.",
+    challenge: "Ritu Ivy Hotel needed a polished hotel website that could showcase rooms, amenities, local trust signals, and direct booking paths informed by [hospitality software solutions](/industries/hospitality).",
     solution: "We created a responsive hotel website with room presentation, inquiry flow, local SEO foundations, Google Maps integration, and conversion-focused calls to action.",
     techUsed: ["React", "Node.js", "MongoDB", "Stripe", "Google Maps API"],
     results: [
