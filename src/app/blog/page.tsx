@@ -7,6 +7,9 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Insights & Updates | CodeNClicks IT Solutions",
   description: "Read the latest insights, strategies, and updates on web development, SEO, digital marketing, and business automation from the CodeNClicks team.",
+  alternates: {
+    canonical: "/blog",
+  },
   openGraph: {
     title: "Insights & Updates | CodeNClicks IT Solutions",
     description: "Read the latest insights, strategies, and updates on web development, SEO, digital marketing, and business automation from the CodeNClicks team.",

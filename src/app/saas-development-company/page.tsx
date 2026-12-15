@@ -22,6 +22,9 @@ import SaasCta from "@/components/saas/SaasCta";
 export const metadata: Metadata = {
   title: "SaaS Development Company | Custom SaaS Development",
   description: "Build scalable SaaS products with multi-tenant architecture, billing, APIs, security and cloud infrastructure. Start your SaaS project with Code N Clicks.",
+  alternates: {
+    canonical: "/saas-development-company",
+  },
 };
 
 export default function SaasDevelopmentCompanyPage() {
